@@ -1,0 +1,226 @@
+/* =========================
+   GENERAL RESET & BASE
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0d0d1a, #1a0d3e, #3e0d5c);
+  color: #fff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   HEADER / NAVIGATION
+========================= */
+.site-header {
+  width: 100%;
+  padding: 20px 0;
+  background: rgba(10, 10, 30, 0.7);
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  color: #ff6fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  position: relative;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  color: #fff;
+}
+
+.nav-links li a.active,
+.nav-links li a:hover {
+  color: #ffdf59;
+}
+
+.nav-links li a::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 0;
+  background: #ffdf59;
+  transition: 0.3s;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+/* =========================
+   HERO / HOME PAGE
+========================= */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  position: relative;
+  /* No stars or twinkling animation */
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ff6fff;
+}
+
+.hero-content h2 span {
+  color: #ffdf59;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: linear-gradient(45deg, #ff6fff, #ffdf59);
+  color: #000;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.03);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background: rgba(10, 10, 30, 0.7);
+  backdrop-filter: blur(5px);
+  color: #ffdf59;
+}
+
+/* =========================
+   SIGNUP / REGISTRATION PAGE
+========================= */
+.signup-section {
+  display: flex;
+  justify-content: center;
+  padding: 120px 20px 50px;
+}
+
+.form-container {
+  background: rgba(10,10,30,0.7);
+  padding: 30px 40px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ff6fff;
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+form input, form select, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+}
+
+form button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(45deg, #ff6fff, #ffdf59);
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: scale(1.03);
+}
+
+/* =========================
+   ABOUT / GALLERY / CONTACT
+========================= */
+.about-section, .gallery-section, .contact-section {
+  padding: 120px 20px 50px;
+}
+
+.about-blocks, .gallery-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.block, .gallery-grid img, .contact-form-container {
+  background: rgba(10,10,30,0.7);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.block:hover, .gallery-grid img:hover, .contact-form-container:hover {
+  transform: translateY(-2px);
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.map-container iframe {
+  border-radius: 12px;
+}

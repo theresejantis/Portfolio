@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup | Therese Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <h1 class="logo">Therese</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="signup.html" class="active">Signup</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="signup-section">
+    <div class="form-container">
+      <h2>Register</h2>
+      <form>
+        <label>First Name: <input type="text" name="fname" required></label>
+        <label>Last Name: <input type="text" name="lname" required></label>
+        <label>Username: <input type="text" name="uname" required></label>
+        <label>Password: <input type="password" name="pass" required></label>
+        <label>Email: <input type="email" name="email" required></label>
+        <label>Phone: <input type="tel" name="phone" required></label>
+        <label>Gender:
+          <select name="gender" required>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Date of Birth: <input type="date" name="dob" required></label>
+        <label>Address: <input type="text" name="address" required></label>
+        <label>City: <input type="text" name="city" required></label>
+        <label>State: <input type="text" name="state" required></label>
+        <label>Country: <input type="text" name="country" required></label>
+        <label>Zip Code: <input type="number" name="zip" required></label>
+        <label>Upload Photo: <input type="file" name="photo" required></label>
+        <label>Skills: <input type="text" name="skills" required></label>
+        <button type="submit">Register</button>
+      </form>
+    </div>
+  </section>
+</body>
+</html>
